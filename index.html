@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holy Spirit Study Guide - Interactive Bible Study</title>
+    <meta name="description" content="Comprehensive interactive Bible study guide focused on the Holy Spirit with verse collections, study tools, and spiritual insights.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕊️</text></svg>">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/print.css" media="print">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-dove"></i>
+                    <h1>Holy Spirit Study Guide</h1>
+                </div>
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <ul class="nav-list">
+                        <li><a href="#overview" class="nav-link active">Overview</a></li>
+                        <li><a href="#receiving" class="nav-link">Receiving</a></li>
+                        <li><a href="#gifts" class="nav-link">Gifts</a></li>
+                        <li><a href="#fruit" class="nav-link">Fruit</a></li>
+                        <li><a href="#warnings" class="nav-link">Warnings</a></li>
+                        <li><a href="#verses" class="nav-link">All Verses</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="search-toggle" aria-label="Toggle search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="progress-toggle" aria-label="View progress">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="progress-indicator">0%</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container" id="searchContainer">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search verses, topics, or references...">
+                <button id="searchBtn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button id="closeSearch" aria-label="Close search">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero" id="overview">
+                <div class="hero-content">
+                    <h2>Understanding the Holy Spirit</h2>
+                    <p class="hero-description">
+                        Explore the biblical teachings about the Holy Spirit through an interactive study guide 
+                        featuring comprehensive verse collections, study questions, and spiritual insights.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="totalVersesCount">0</span>
+                            <span class="stat-label">Bible Verses</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Study Modules</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="completedCount">0</span>
+                            <span class="stat-label">Completed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://pixabay.com/get/gd99d9182fb981d81ebb3f61b3b4a244521f088446574268785c6649a143eb85da639d43a417dfb426b9f114e2a50afe96e9d33bfb3d0faecc1832220ad423fe0_1280.jpg" 
+                         alt="Biblical study materials" loading="lazy">
+                </div>
+            </section>
+
+            <!-- Study Modules -->
+            <div class="study-modules">
+                
+                <!-- Module 1: Receiving the Holy Spirit -->
+                <section class="study-module" id="receiving">
+                    <div class="module-header">
+                        <h2>
+                            <i class="fas fa-gift"></i>
+                            Receiving the Holy Spirit
+                        </h2>
+                        <div class="module-actions">
+                            <button class="bookmark-toggle" data-module="receiving">
+                                <i class="far fa-bookmark"></i>
+                            </button>
+                            <button class="complete-toggle" data-module="receiving">
+                                <i class="fas fa-check"></i>
+                                Mark Complete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-content">
+                        <div class="intro-text">
+                            <p>Learn about how believers receive the Holy Spirit according to Scripture, 
+                            including the promises of Jesus and the experiences of the early church.</p>
+                        </div>
+                        
+                        <div class="verse-collection" data-topic="receiving">
+                            <!-- Verses will be populated by JavaScript -->
+                        </div>
+                        
+                        <div class="study-questions">
+                            <h3>Study Questions</h3>
+                            <div class="questions-list">
+                                <div class="question">
+                                    <p><strong>1.</strong> According to Acts 2:38, what are the prerequisites for receiving the Holy Spirit?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="receiving-1"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>2.</strong> How does Jesus describe the coming of the Holy Spirit in John 14:16-17?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="receiving-2"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>3.</strong> What role does faith play in receiving the Holy Spirit according to Galatians 3:14?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="receiving-3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Module 2: Gifts of the Holy Spirit -->
+                <section class="study-module" id="gifts">
+                    <div class="module-header">
+                        <h2>
+                            <i class="fas fa-star"></i>
+                            Gifts of the Holy Spirit
+                        </h2>
+                        <div class="module-actions">
+                            <button class="bookmark-toggle" data-module="gifts">
+                                <i class="far fa-bookmark"></i>
+                            </button>
+                            <button class="complete-toggle" data-module="gifts">
+                                <i class="fas fa-check"></i>
+                                Mark Complete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-content">
+                        <div class="intro-text">
+                            <p>Explore the diverse gifts given by the Holy Spirit for the edification of the church 
+                            and the advancement of God's kingdom.</p>
+                        </div>
+                        
+                        <div class="verse-collection" data-topic="gifts">
+                            <!-- Verses will be populated by JavaScript -->
+                        </div>
+                        
+                        <div class="study-questions">
+                            <h3>Study Questions</h3>
+                            <div class="questions-list">
+                                <div class="question">
+                                    <p><strong>1.</strong> What are the nine gifts listed in 1 Corinthians 12:8-10?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="gifts-1"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>2.</strong> According to 1 Corinthians 12:11, who determines which gifts are given to each person?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="gifts-2"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>3.</strong> What is the purpose of spiritual gifts according to 1 Corinthians 12:7?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="gifts-3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Module 3: Fruit of the Holy Spirit -->
+                <section class="study-module" id="fruit">
+                    <div class="module-header">
+                        <h2>
+                            <i class="fas fa-apple-alt"></i>
+                            Fruit of the Holy Spirit
+                        </h2>
+                        <div class="module-actions">
+                            <button class="bookmark-toggle" data-module="fruit">
+                                <i class="far fa-bookmark"></i>
+                            </button>
+                            <button class="complete-toggle" data-module="fruit">
+                                <i class="fas fa-check"></i>
+                                Mark Complete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-content">
+                        <div class="intro-text">
+                            <p>Discover the character qualities that the Holy Spirit produces in the life of believers, 
+                            transforming us into the likeness of Christ.</p>
+                        </div>
+                        
+                        <div class="verse-collection" data-topic="fruit">
+                            <!-- Verses will be populated by JavaScript -->
+                        </div>
+                        
+                        <div class="study-questions">
+                            <h3>Study Questions</h3>
+                            <div class="questions-list">
+                                <div class="question">
+                                    <p><strong>1.</strong> List the nine fruits of the Spirit mentioned in Galatians 5:22-23.</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="fruit-1"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>2.</strong> How does the fruit of the Spirit contrast with the works of the flesh in Galatians 5:19-21?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="fruit-2"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>3.</strong> Which fruit of the Spirit do you most need to develop in your life?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="fruit-3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Module 4: Warnings and Sins Against the Holy Spirit -->
+                <section class="study-module" id="warnings">
+                    <div class="module-header">
+                        <h2>
+                            <i class="fas fa-exclamation-triangle"></i>
+                            Warnings and Sins Against the Holy Spirit
+                        </h2>
+                        <div class="module-actions">
+                            <button class="bookmark-toggle" data-module="warnings">
+                                <i class="far fa-bookmark"></i>
+                            </button>
+                            <button class="complete-toggle" data-module="warnings">
+                                <i class="fas fa-check"></i>
+                                Mark Complete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-content">
+                        <div class="intro-text">
+                            <p>Understand the serious warnings in Scripture about grieving, quenching, and blaspheming 
+                            the Holy Spirit, and how to avoid these sins.</p>
+                        </div>
+                        
+                        <div class="verse-collection" data-topic="warnings">
+                            <!-- Verses will be populated by JavaScript -->
+                        </div>
+                        
+                        <div class="study-questions">
+                            <h3>Study Questions</h3>
+                            <div class="questions-list">
+                                <div class="question">
+                                    <p><strong>1.</strong> What does it mean to "grieve" the Holy Spirit according to Ephesians 4:30?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="warnings-1"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>2.</strong> How can believers avoid "quenching" the Spirit as mentioned in 1 Thessalonians 5:19?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="warnings-2"></textarea>
+                                </div>
+                                <div class="question">
+                                    <p><strong>3.</strong> What is the unpardonable sin according to Matthew 12:31-32?</p>
+                                    <textarea class="answer-input" placeholder="Write your reflection here..." data-question="warnings-3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Module 5: All Verses Collection -->
+                <section class="study-module" id="verses">
+                    <div class="module-header">
+                        <h2>
+                            <i class="fas fa-book"></i>
+                            Complete Verse Collection
+                        </h2>
+                        <div class="module-actions">
+                            <button class="bookmark-toggle" data-module="verses">
+                                <i class="far fa-bookmark"></i>
+                            </button>
+                            <div class="filter-dropdown">
+                                <button class="filter-toggle">
+                                    <i class="fas fa-filter"></i>
+                                    Filter
+                                </button>
+                                <div class="filter-options">
+                                    <label><input type="checkbox" value="all" checked> All Verses</label>
+                                    <label><input type="checkbox" value="receiving"> Receiving</label>
+                                    <label><input type="checkbox" value="gifts"> Gifts</label>
+                                    <label><input type="checkbox" value="fruit"> Fruit</label>
+                                    <label><input type="checkbox" value="warnings"> Warnings</label>
+                                    <label><input type="checkbox" value="john"> Gospel of John</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="module-content">
+                        <div class="intro-text">
+                            <p>Browse the complete collection of Bible verses about the Holy Spirit, 
+                            organized by topic and book for comprehensive study.</p>
+                        </div>
+                        
+                        <div class="verse-collection" data-topic="all">
+                            <!-- All verses will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Progress Modal -->
+    <div class="modal" id="progressModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Study Progress</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="progress-overview">
+                    <div class="progress-circle">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle cx="60" cy="60" r="54" fill="transparent" stroke="#e0e0e0" stroke-width="4"/>
+                            <circle cx="60" cy="60" r="54" fill="transparent" stroke="#4CAF50" stroke-width="4" 
+                                    stroke-dasharray="339.292" stroke-dashoffset="339.292" class="progress-ring-circle"/>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="progress-percentage">0%</span>
+                            <span class="progress-label">Complete</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-details">
+                    <div class="progress-item">
+                        <span class="progress-item-label">Modules Completed:</span>
+                        <span class="progress-item-value" id="modulesCompleted">0/5</span>
+                    </div>
+                    <div class="progress-item">
+                        <span class="progress-item-label">Verses Bookmarked:</span>
+                        <span class="progress-item-value" id="versesBookmarked">0</span>
+                    </div>
+                    <div class="progress-item">
+                        <span class="progress-item-label">Study Time:</span>
+                        <span class="progress-item-value" id="studyTime">0 minutes</span>
+                    </div>
+                </div>
+                <div class="bookmarked-verses">
+                    <h4>Bookmarked Verses</h4>
+                    <div class="bookmarked-list" id="bookmarkedList">
+                        <!-- Bookmarked verses will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Study Guide</h4>
+                    <p>An interactive Bible study resource focused on understanding the Holy Spirit through Scripture.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#receiving">Receiving the Spirit</a></li>
+                        <li><a href="#gifts">Spiritual Gifts</a></li>
+                        <li><a href="#fruit">Fruit of the Spirit</a></li>
+                        <li><a href="#warnings">Warnings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Scripture Version</h4>
+                    <p>All verses are from the English Standard Version (ESV) unless otherwise noted.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Holy Spirit Study Guide. Created for spiritual growth and biblical understanding.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/bible-data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

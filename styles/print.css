@@ -1,0 +1,269 @@
+/* Print Styles for Holy Spirit Study Guide */
+@media print {
+    /* Reset for print */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+    
+    /* Hide non-essential elements */
+    .header,
+    .search-container,
+    .hero-image,
+    .module-actions,
+    .verse-actions,
+    .footer,
+    .modal,
+    button:not(.print-only),
+    .nav,
+    .header-actions {
+        display: none !important;
+    }
+    
+    /* Page setup */
+    @page {
+        margin: 1in;
+        size: letter;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+        color: #000;
+        background: white;
+    }
+    
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+    
+    /* Typography adjustments */
+    h1 { font-size: 24pt; }
+    h2 { font-size: 20pt; }
+    h3 { font-size: 16pt; }
+    h4 { font-size: 14pt; }
+    h5, h6 { font-size: 12pt; }
+    
+    /* Hero section for print */
+    .hero {
+        padding: 0;
+        background: none;
+        page-break-after: avoid;
+    }
+    
+    .hero-content {
+        text-align: left;
+        margin-bottom: 1in;
+    }
+    
+    .hero h2 {
+        border-bottom: 2pt solid #000;
+        padding-bottom: 0.2in;
+    }
+    
+    .hero-stats {
+        display: none;
+    }
+    
+    /* Study modules */
+    .study-module {
+        page-break-before: always;
+        background: none;
+        box-shadow: none;
+        border: 1pt solid #000;
+        margin-bottom: 0.5in;
+    }
+    
+    .study-module:first-of-type {
+        page-break-before: avoid;
+    }
+    
+    .module-header {
+        background: #f0f0f0;
+        border-bottom: 1pt solid #000;
+        padding: 0.2in;
+    }
+    
+    .module-header h2 {
+        margin: 0;
+        font-size: 18pt;
+    }
+    
+    .module-content {
+        padding: 0.2in;
+    }
+    
+    /* Verses */
+    .verse-group {
+        page-break-inside: avoid;
+        margin-bottom: 0.3in;
+    }
+    
+    .verse-group h4 {
+        border-bottom: 1pt solid #000;
+        padding-bottom: 0.1in;
+        margin-bottom: 0.2in;
+    }
+    
+    .verse {
+        border: 1pt solid #ccc;
+        border-left: 3pt solid #000;
+        margin-bottom: 0.2in;
+        padding: 0.15in;
+        page-break-inside: avoid;
+        background: none;
+    }
+    
+    .verse-header {
+        margin-bottom: 0.1in;
+    }
+    
+    .verse-reference {
+        font-weight: bold;
+        font-size: 11pt;
+    }
+    
+    .verse-text {
+        font-style: italic;
+        margin-bottom: 0.1in;
+        font-size: 11pt;
+    }
+    
+    .verse-notes {
+        font-size: 9pt;
+        background: #f8f8f8;
+        border: 1pt solid #ddd;
+        padding: 0.1in;
+    }
+    
+    /* Study questions */
+    .study-questions {
+        background: #f8f8f8;
+        border: 1pt solid #000;
+        padding: 0.2in;
+        page-break-inside: avoid;
+    }
+    
+    .question {
+        margin-bottom: 0.3in;
+        background: white;
+        border: 1pt solid #ccc;
+        padding: 0.1in;
+    }
+    
+    .answer-input {
+        border: none;
+        border-bottom: 1pt solid #000;
+        background: none;
+        height: 1in;
+        width: 100%;
+        padding: 0;
+    }
+    
+    /* Print-specific content */
+    .print-header {
+        display: block !important;
+        text-align: center;
+        border-bottom: 2pt solid #000;
+        padding-bottom: 0.2in;
+        margin-bottom: 0.3in;
+    }
+    
+    .print-footer {
+        display: block !important;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-size: 9pt;
+        border-top: 1pt solid #000;
+        padding-top: 0.1in;
+    }
+    
+    /* Page breaks */
+    .page-break {
+        page-break-before: always;
+    }
+    
+    .no-break {
+        page-break-inside: avoid;
+    }
+    
+    /* Links */
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #666;
+    }
+    
+    a[href^="#"]:after {
+        content: "";
+    }
+    
+    /* Table of contents for print */
+    .print-toc {
+        display: block !important;
+        page-break-after: always;
+    }
+    
+    .print-toc h2 {
+        text-align: center;
+        border-bottom: 2pt solid #000;
+        padding-bottom: 0.2in;
+    }
+    
+    .print-toc ul {
+        list-style: none;
+        padding: 0;
+    }
+    
+    .print-toc li {
+        padding: 0.1in 0;
+        border-bottom: 1pt dotted #ccc;
+    }
+    
+    .print-toc a {
+        text-decoration: none;
+        color: #000;
+    }
+    
+    /* Ensure proper margins */
+    .study-modules {
+        padding: 0;
+    }
+    
+    /* Hide interactive elements */
+    .bookmark-toggle,
+    .complete-toggle,
+    .verse-bookmark,
+    .verse-copy,
+    .filter-dropdown,
+    .search-toggle,
+    .progress-toggle {
+        display: none !important;
+    }
+}
+
+/* Print preview styles (when viewing on screen but preparing for print) */
+@media screen {
+    .print-preview {
+        background: white;
+        color: #000;
+        font-family: 'Times New Roman', serif;
+        max-width: 8.5in;
+        margin: 0 auto;
+        padding: 1in;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+    
+    .print-preview .header,
+    .print-preview .search-container,
+    .print-preview .hero-image,
+    .print-preview .module-actions,
+    .print-preview .verse-actions,
+    .print-preview .footer {
+        display: none;
+    }
+}

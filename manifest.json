@@ -1,0 +1,103 @@
+{
+  "name": "Holy Spirit Study Guide",
+  "short_name": "Holy Spirit Guide",
+  "description": "Comprehensive interactive Bible study guide focused on the Holy Spirit with verse collections, study tools, and spiritual insights.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c3e50",
+  "orientation": "portrait-primary",
+  "categories": ["education", "lifestyle", "books"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><circle fill='%232c3e50' cx='96' cy='96' r='96'/><text x='96' y='140' font-size='120' text-anchor='middle' fill='white'>🕊️</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><circle fill='%232c3e50' cx='256' cy='256' r='256'/><text x='256' y='350' font-size='300' text-anchor='middle' fill='white'>🕊️</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://pixabay.com/get/gd99d9182fb981d81ebb3f61b3b4a244521f088446574268785c6649a143eb85da639d43a417dfb426b9f114e2a50afe96e9d33bfb3d0faecc1832220ad423fe0_1280.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "platform": "wide",
+      "label": "Holy Spirit Study Guide - Main interface showing study modules and verse collections"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Receiving the Holy Spirit",
+      "short_name": "Receiving",
+      "description": "Study about receiving the Holy Spirit",
+      "url": "/#receiving",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><circle fill='%233498db' cx='48' cy='48' r='48'/><text x='48' y='68' font-size='60' text-anchor='middle' fill='white'>🎁</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Gifts of the Spirit",
+      "short_name": "Gifts",
+      "description": "Explore spiritual gifts",
+      "url": "/#gifts",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><circle fill='%23f39c12' cx='48' cy='48' r='48'/><text x='48' y='68' font-size='60' text-anchor='middle' fill='white'>⭐</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Fruit of the Spirit",
+      "short_name": "Fruit",
+      "description": "Study the fruit of the Spirit",
+      "url": "/#fruit",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><circle fill='%2327ae60' cx='48' cy='48' r='48'/><text x='48' y='68' font-size='60' text-anchor='middle' fill='white'>🍎</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Search Verses",
+      "short_name": "Search",
+      "description": "Search Bible verses about the Holy Spirit",
+      "url": "/?search=true",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><circle fill='%23e74c3c' cx='48' cy='48' r='48'/><text x='48' y='68' font-size='60' text-anchor='middle' fill='white'>🔍</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "features": [
+    "Cross Platform",
+    "Progressive Web App",
+    "Offline Support",
+    "Search Functionality",
+    "Progress Tracking",
+    "Bookmarking",
+    "Study Notes",
+    "Responsive Design"
+  ]
+}
